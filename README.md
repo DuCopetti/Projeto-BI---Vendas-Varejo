@@ -13,7 +13,7 @@ A empresa quer entender: quais categorias vendem mais, quais lojas performam mel
 1. **Dados de origem**: 4 arquivos (planilhas/CSV) simulando exportações de um sistema de vendas — `lojas`, `produtos`, `clientes`, `vendas` (4.200 pedidos).
 2. **Modelagem**: banco relacional em SQLite, seguindo **esquema estrela** — `vendas` como tabela fato, `lojas`/`produtos`/`clientes` como dimensões, com chaves estrangeiras e integridade referencial validada.
 3. **Validação em SQL**: todas as métricas do dashboard foram primeiro calculadas e validadas em SQL, antes de serem replicadas como medidas DAX — garantindo que os números do Power BI batessem com uma fonte independente.
-4. **Conexão**: Power BI ↔ SQLite via driver ODBC (não há conector nativo).
+4. **Conexão**: Power BI ↔ SQLite via driver ODBC.
 5. **Modelo no Power BI**: tabela calendário dedicada (`CALENDAR()`) relacionada à data de pedido, para permitir análises por mês/trimestre/ano.
 6. **Dashboard**: 4 páginas — Visão Geral, Produtos, Clientes e Lojas, Devoluções e Pagamento.
 
